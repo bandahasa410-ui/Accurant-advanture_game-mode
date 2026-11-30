@@ -1,0 +1,8 @@
+# Folder buatan Godot (dibuat ulang otomatis)
+.godot/
+# Hasil build
+build/
+*.apk
+*.aab
+export_credentials.cfg
+.DS_Store
